@@ -241,6 +241,7 @@
 		<meta property="role" refines="#transcriber-7" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-8">Judith Boss</dc:contributor>
 		<meta property="file-as" refines="#transcriber-8">Boss, Judith</meta>
+		<meta property="schema:alternateName" refines="#transcriber-8">Judy Boss</meta>
 		<meta property="role" refines="#transcriber-8" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-9">David Widger</dc:contributor>
 		<meta property="file-as" refines="#transcriber-9">Widger, David</meta>
